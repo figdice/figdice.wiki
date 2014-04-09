@@ -1,1 +1,1 @@
-Welcome to the figdice wiki!
+See [[The FigDice XML markup]]
