@@ -1,5 +1,7 @@
 # Manual
 
+See also http://www.figdice.org/en/manual.html
+
 1. [[The FigDice XML markup]]
 1. The [[Expressions|Expression]]
   1. [[Universe]]
