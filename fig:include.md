@@ -11,7 +11,7 @@ In the current version, there is no run-time check to avoid infinite inclusion l
 
 ### Attributes
 `file` : required, static
-The file to include. It must be a relative path from the caller template.
+The file to include. It **must** be a relative path from the caller template.
 
 Example
 ~~~~xml
