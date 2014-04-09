@@ -9,3 +9,6 @@
   1. [[The ad-hoc evaluation]]
   1. [[Dynamic Path Components]]
   1. [[Built-in Functions]]
+1. [[Internationalization]]
+  1. [[Dictionaries|Dictionary]]
+  1. [[Caching]]
