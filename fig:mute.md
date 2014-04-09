@@ -4,7 +4,9 @@ This attribute lets you specify whether the envelope of the holding tag must be 
 The inner contents of the tag are always rendered: only the rendering of the tag itself, with all its attributes, is controlled by `fig:mute`. The value of `fig:mute` is an [[expression]] evaluating to true or false.
 
 ### Value
-[[Expression]]. If evaluating to **true**, the engine will only produce the inner contents of the tag, omitting the tag itself and its attributes. If **false**, the outer tag is output, with all its attributes.
+[[Expression]].
+If evaluating to **true**, the engine will only produce the inner contents of the tag, omitting the tag itself and its attributes.
+If **false**, the outer tag is output, with all its attributes.
 
 ### Example
 FigDice Template:
