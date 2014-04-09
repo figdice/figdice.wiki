@@ -14,7 +14,8 @@ It is possible to nest several groups, at different levels of depth in the XML t
 Note that each condition can test anything. Unlinke the switch/case construct, where one single expression is tested against several values, here each fig:case attribute can use a different condition. The only rule is that, as soon as one is satisfied, in the order of the DOM, then the group finishes.
 
 ### Value
-[[Expression]]. If evaluating to **true**: indicates that the tag should be rendered with all its contents. The other members of the group are then short-circuited.
+[[Expression]].
+If evaluating to **true**: indicates that the tag should be rendered with all its contents. The other members of the group are then short-circuited.
 If **false**, the engine skips the tag and all its contents, including active directives such as [[fig:feed]] or [[fig:include]].
 
 ### Example
