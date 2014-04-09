@@ -7,3 +7,5 @@
   1. [[Keywords and Operators]]
   1. [[Iterations and Context]]
   1. [[The ad-hoc evaluation]]
+  1. [[Dynamic Path Components]]
+  1. [[Built-in Functions]]
