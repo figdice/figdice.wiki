@@ -2,3 +2,8 @@
 
 1. [[The FigDice XML markup]]
 1. The [[Expressions|Expression]]
+  1. [[Universe]]
+  1. [[The Path|Path]]
+  1. [[Keywords and Operators]]
+  1. [[Iterations and Context]]
+  1. [[The ad-hoc evaluation]]
