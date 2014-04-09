@@ -1,2 +1,2 @@
 1. [[The FigDice XML markup]]
-1. The [[Expressions||Expression]]
+1. The [[Expressions|Expression]]
