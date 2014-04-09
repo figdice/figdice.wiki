@@ -6,12 +6,12 @@ Its value is an [[expression]] whose result is used as the contents of the tag, 
 
 **/!\** CAUTION: All the children are removed, including active tags such as [[fig:include]] or [[fig:feed]].
 
-### Value
------
+## Value
+
 An [[expression]] that is evaluated and used as the contents of the tag. The outer envelope itself, is preserved.
 
-### Example
--------
+## Example
+
 Template:
 ~~~~xml
 <div>
