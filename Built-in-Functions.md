@@ -11,9 +11,9 @@ In addition to the Built-in Functions, you can develop your own [[User-defined f
 The built-in functions are described in the following tables.
 
 ### Functions operating on collections
-| Function name | Syntax | Description |
-|----|---|---|
-**count** | `count` ( `<indexed array>` ) | Returns the number of items in the specified collection.
+| Function | Description |
+|----|---|
+**count** ( `<indexed array>` ) | Returns the number of items in the specified collection.
 
 ### Functions operating on iterations
 
@@ -22,26 +22,26 @@ They run on the current item of the iteration, and there is no way to call these
 
 In nested loops, if you need to use iteration functions on outer loop's items, you must capture their values using [[fig:mount]].
 
-| Function name | Syntax | Description |
-|----|---|---|
-**even** | `even` () | Returns true when the 1-based position of the current iteration is an even number.<br>Returns false otherwise. |
-**first** | `first` () | Returns true at the first iteration of a loop.<br>Returns false in all other iterations.
-**key** | `key` () | When the loop is running on an associative array, returns the key of the current item.
-**last** | `last` () | Returns true at the last iteration of a loop.<br>Returns false in all other iterations.<br>Equivalent to: `not( first() )`
-**odd** | `odd` () | Returns true when the 1-based position of the current iteration is an odd number.<br>Returns false otherwise.<br>Equivalent to: `not( even() )`
-**position** | `position` () | Returns the current 1-based index of the running iteration.
+| Function | Description |
+|----|---|
+**even** () | Returns true when the 1-based position of the current iteration is an even number.<br>Returns false otherwise. |
+**first** () | Returns true at the first iteration of a loop.<br>Returns false in all other iterations.
+**key** () | When the loop is running on an associative array, returns the key of the current item.
+**last** () | Returns true at the last iteration of a loop.<br>Returns false in all other iterations.<br>Equivalent to: `not( first() )`
+**odd** () | Returns true when the 1-based position of the current iteration is an odd number.<br>Returns false otherwise.<br>Equivalent to: `not( even() )`
+**position** () | Returns the current 1-based index of the running iteration.
 
 ### Functions operating on scalar values
-| Function name | Syntax | Description |
+| Function | Description |
 |----|---|---|
-**const** |  | 
-**default** |  | 
-**format_number** |  | 
+**const** ( `expression` ) | Looks up the PHP const value defined by the specified name, and returns its value.<br>The lookup is guarded: an undefined const will not cause failure (but returns false instead).<br><br>Class consts can be looked up with the scope operator `::`, as in:<br>`const ( 'MyClass::MYCONST' )`<br>The mechanism of evaluation of the literal outcome of the expression, as being the name of a constant, is highly language-dependent.
+**default** ( `tentativeExpression`, `defaultValue` ) | Use the specified `tentativeExpression`, unless it evaluates to false (if the [[path]] does not exists, for example), in which case use the `defaultValue` instead.
+**format_number** (`number` [, `decimals` [, `decPoint` [, `thousandSep` ]]] ) | Returns a numeric value formatted with the specified number of decimal digits, symbol for decimal point, and symbol for thousands separator.<br>The first argument is mandatory, the others are optional.<br><br>`decimals` defaults to 2.<br>`decPoint` defaults to comma ','.<br>`thousandSep` defaults to space ' '.
 **format_timestamp** |  | 
-**GET** |  | 
-**if** |  | 
-**not** |  | 
-**php** |  | 
+**GET** ( `string` ) | Returns the value of the specified URL parameter from the HTTP GET request.<br>Returns empty if the parameter does not exist.
+**if**  ( `condition`, `thenExpression`, `elseExpression` ) | This function acts as the ternary operator. If `condition` is true, returns `thenExpression`. If false, returns `elseExpression`.
+**not** ( `expression` ) | This function is the logical Not operation. It evaluates the logical expression and returns it negation.
+**php** ( `funcName`, [ `arguments...` ] ) | Executes an arbitrary PHP function, given its name. All the remaining arguments are evaluated by FigDice and their result passed to the PHP function.
 **substr** |  | 
 **xml** |  | 
 **xpath** |  | 
