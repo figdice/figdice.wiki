@@ -1,0 +1,47 @@
+In the FigDice [[Expression]] language you can call functions, using a syntax similar to that of the C language.
+
+All the arguments are Expressions. Depending on the function's semantic, they can be of various types: strings, numeric, boolean, or even data collections or XML nodes.
+
+During a function call, all the arguments are evaluated beforehand, and then passed to the function.
+
+Functions names are case-sensitive.
+
+In addition to the Built-in Functions, you can develop your own [[User-defined functions]] using the provided API.
+
+The built-in functions are described in the following tables.
+
+### Functions operating on collections
+| Function name | Syntax | Description |
+|----|---|---|
+**count** | `count` ( `<indexed array>` ) | Returns the number of items in the specified collection.
+
+### Functions operating on iterations
+
+These functions do not have any arguments. They can only be called within a fig:walk loop.
+They run on the current item of the iteration, and there is no way to call these functions on outer loops' items from within a nested loop.
+
+In nested loops, if you need to use iteration functions on outer loop's items, you must capture their values using [[fig:mount]].
+
+| Function name | Syntax | Description |
+|----|---|---|
+**even** | `even` () | Returns true when the 1-based position of the current iteration is an even number.<br>Returns false otherwise. |
+**first** | `first` () | Returns true at the first iteration of a loop.<br>Returns false in all other iterations.
+**key** | `key` () | When the loop is running on an associative array, returns the key of the current item.
+**last** | `last` () | Returns true at the last iteration of a loop.<br>Returns false in all other iterations.<br>Equivalent to: `not( first() )`
+**odd** | `odd` () | Returns true when the 1-based position of the current iteration is an odd number.<br>Returns false otherwise.<br>Equivalent to: `not( even() )`
+**position** | `position` () | Returns the current 1-based index of the running iteration.
+
+### Functions operating on scalar values
+| Function name | Syntax | Description |
+|----|---|---|
+**const** |  | 
+**default** |  | 
+**format_number** |  | 
+**format_timestamp** |  | 
+**GET** |  | 
+**if** |  | 
+**not** |  | 
+**php** |  | 
+**substr** |  | 
+**xml** |  | 
+**xpath** |  | 
