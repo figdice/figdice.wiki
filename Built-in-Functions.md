@@ -43,5 +43,10 @@ In nested loops, if you need to use iteration functions on outer loop's items, y
 **not** ( `expression` ) | This function is the logical Not operation. It evaluates the logical expression and returns it negation.
 **php** ( `funcName`, [ `arguments...` ] ) | Executes an arbitrary PHP function, given its name. All the remaining arguments are evaluated by FigDice and their result passed to the PHP function.
 **substr** ( `string`, `start`, [ `length` ] ) | Your usual substring function. `start` is zero-based. If `length` is omitted, the function returns the right part of the `string`. | 
-**xml** |  | 
+
+
+### XML-related Functions
+| Function | Description |
+|----|---|
+**xml** ( `complex data` ) | This function is a bit special: it expects an XML node as parameter, and returns a handle on the underlying XML structure, to be used with `xpath`.<br>The primary usage of the `xml` function, is when you need to pass complex XML data to a macro, or when you need to process some parts of your own template in a programmatic way.<br><br>It is necessary to capture the result of this function in a variable, via the fig:mount directive.<br><br>Example:<br> | 
 **xpath** |  | 
