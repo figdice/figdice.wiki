@@ -14,4 +14,5 @@ This means that, should a `View` object try to output some logs, it will ask the
 ). Your LoggerFactoryDelegate can decide, based on the class name, what kind of LoggerInterface to supply (and which configuration for the instance). Therefore you will be able to turn on the logging related to [[i18n|Internationalization]] classes, for example, and off for the [[Expressions|Expression]] parser.
 
 
-This approach enables a soft coupling between the FigDice library and your logging system: because most of the internal FigDice objects are created during the rendering phase (sub-[[Views|View]], Tags objects, [[Expression parsers|Expression]] and so on), you cannot directly pass them a LoggerInterface instance through the Psr\Log\LoggerAwareInterface mechanism. The Factory static, and its Delegate singleton (which you provide) creates the bridge.
+
+This approach enables a soft coupling between the FigDice library and your logging system: because most of the internal FigDice objects are created during the rendering phase (sub-[[Views|View]], Tags objects, [[Expression parsers|Expression]] and so on), you cannot directly pass them a LoggerInterface instance through the Psr\Log\LoggerAwareInterface mechanism. The Factory static, and its Delegate singleton (which you provide) create the bridge.
