@@ -1,4 +1,4 @@
-The Expressions are what you place in FigDice evaluated attributes and in curly braces `{ }` in ad-hoc blocks.
+The Expressions are what you place in FigDice evaluated [[attributes|The-FigDice-XML-markup]] and in curly braces `{ }` in ad-hoc blocks.
 
 They are evaluated by the system during the template run-time phase. An expression leads to one single resulting value, which can be of any data type.
 
@@ -6,4 +6,4 @@ FigDice implements a powerful expression engine based on the principle that the 
 
 This principle results in a very simple yet robust syntax, which provides a way to use homogeneous data available in the [[Universe]], perform operations with them, control the iterations of loops, etc.
 
-An Expression is made of arithmetical, logical and string operations on data elements ([[Paths]]) present in the [[Universe]], and on literal strings, numerical and boolean values, as well as [[Function]] calls.
+An Expression is made of arithmetical, logical and string operations on data elements ([[Paths]]) present in the [[Universe]], and on literal strings, numerical and boolean values, as well as [[Function|Built-in-Functions]] calls.
