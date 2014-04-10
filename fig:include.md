@@ -13,7 +13,7 @@ In the current version, there is no run-time check to avoid infinite inclusion l
 `file` : required, static
 The file to include. It **must** be a relative path from the caller template.
 
-Example
+### Example
 ~~~~xml
 <div>
 	<fig:include file="../header-menu.html.xml" />
