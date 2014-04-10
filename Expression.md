@@ -1,4 +1,4 @@
-The Expressions are what you place in FigDice evaluated [[attributes|The-FigDice-XML-markup]] and in curly braces `{ }` in ad-hoc blocks.
+The Expressions are what you place in FigDice evaluated [[attributes|The-FigDice-XML-markup]] and in curly braces `{ }` in [[ad-hoc blocks|The-ad-hoc-evaluation]].
 
 They are evaluated by the system during the template run-time phase. An expression leads to one single resulting value, which can be of any data type.
 
