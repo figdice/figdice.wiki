@@ -1,4 +1,4 @@
-The various FigDice internal classes will occasionally output some logging information, to inform you if something went wrong, or to let you know about missing translations in your [[Dictionaries]] and so on.
+The various FigDice internal classes will occasionally output some logging information, to inform you if something went wrong, or to let you know about missing translations in your [[Dictionaries|Dictionary]] and so on.
 
 Logging in FigDice is provided by the [PSR3](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-3-logger-interface.md) interface. This means that you can use any implementation you like, such as [Monolog](https://github.com/Seldaek/monolog). The default implementation (NullLogger) is a required dependency of the FigDice project.
 
