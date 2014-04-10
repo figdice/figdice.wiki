@@ -42,6 +42,6 @@ In nested loops, if you need to use iteration functions on outer loop's items, y
 **if**  ( `condition`, `thenExpression`, `elseExpression` ) | This function acts as the ternary operator. If `condition` is true, returns `thenExpression`. If false, returns `elseExpression`.
 **not** ( `expression` ) | This function is the logical Not operation. It evaluates the logical expression and returns it negation.
 **php** ( `funcName`, [ `arguments...` ] ) | Executes an arbitrary PHP function, given its name. All the remaining arguments are evaluated by FigDice and their result passed to the PHP function.
-**substr** |  | 
+**substr** ( `string`, `start`, [ `length` ] ) | Your usual substring function. `start` is zero-based. If `length` is omitted, the function returns the right part of the `string`. | 
 **xml** |  | 
 **xpath** |  | 
