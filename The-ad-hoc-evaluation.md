@@ -11,6 +11,9 @@ The third form of attribute is called **ad hoc**: where you should normally use 
   fig:text="countryName" />
 ~~~~
 
+In this example, the `id` attribute will be rendered into something like `opt_12_country`.<br>
+The `value` attribute, which is normally static too (as an non-FigDice, HTML attribute), receives the evaluation of the `countryCode` [[path|Path]].<br>
+
 Ad hoc expressions behave exactly the same as standard FigDice expressions. In particular, you can use built-in functions, user-defined functions, and any path and operator.
 
 The number of evaluated parts in an ad hoc attribute is not limited.
