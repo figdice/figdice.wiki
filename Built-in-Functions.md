@@ -34,15 +34,15 @@ In nested loops, if you need to use iteration functions on outer loop's items, y
 ### Functions operating on scalar values
 | Function | Description |
 |----|---|---|
-**const** ( `expression` ) | Looks up the PHP const value defined by the specified name, and returns its value.<br>The lookup is guarded: an undefined const will not cause failure (but returns false instead).<br><br>Class consts can be looked up with the scope operator `::`, as in:<br>`const ( 'MyClass::MYCONST' )`<br>The mechanism of evaluation of the literal outcome of the expression, as being the name of a constant, is highly language-dependent.<br>**Caveat** In a FigDice string literal, the backslash `\` is the escape character for the single-quote `'`. In order to input a backslash character, you must escape it, thus double the `\\`. Therefore, when you need to use a namespaced class' const, you have to double all the namespace-component-separators.<br>*Example:* ` const('\\my\\package\\MyClass::MYCONST') `
+**const** ( `expression` ) | Looks up the PHP const value defined by the specified name, and returns its value.<br>The lookup is guarded: an undefined const will not cause failure (but returns false instead).<br><br>Class consts can be looked up with the scope operator `::`, as in:<br>`const ( 'MyClass::MYCONST' )`<br>The mechanism of evaluation of the literal outcome of the expression, as being the name of a constant, is highly language-dependent.<br>**Caveat:** In a FigDice string literal, the backslash `\` is the escape character for the single-quote `'`. In order to input a backslash character, you must escape it, thus double the `\\`. Therefore, when you need to use a namespaced class' const, you have to double all the namespace-component-separators.<br>*Example:* ` const('\\my\\package\\MyClass::MYCONST') `
 **default** ( `tentativeExpression`, `defaultValue` ) | Use the specified `tentativeExpression`, unless it evaluates to false (if the [[path]] does not exists, for example), in which case use the `defaultValue` instead.
 **format_number** (`number` [, `decimals` [, `decPoint` [, `thousandSep` ]]] ) | Returns a numeric value formatted with the specified number of decimal digits, symbol for decimal point, and symbol for thousands separator.<br>The first argument is mandatory, the others are optional.<br><br>`decimals` defaults to 2.<br>`decPoint` defaults to comma ','.<br>`thousandSep` defaults to space ' '.
 **format_timestamp** |  | 
 **GET** ( `string` ) | Returns the value of the specified URL parameter from the HTTP GET request.<br>Returns empty if the parameter does not exist.
 **if**  ( `condition`, `thenExpression`, `elseExpression` ) | This function acts as the ternary operator. If `condition` is true, returns `thenExpression`. If false, returns `elseExpression`.
 **not** ( `expression` ) | This function is the logical Not operation. It evaluates the logical expression and returns it negation.
-**php** ( `funcName`, [ `arguments...` ] ) | Executes an arbitrary PHP function, given its name. All the remaining arguments are evaluated by FigDice and their result passed to the PHP function.
-**substr** ( `string`, `start`, [ `length` ] ) | Your usual substring function. `start` is zero-based. If `length` is omitted, the function returns the right part of the `string`. | 
+**php** ( `funcName` [, `arguments...` ] ) | Executes an arbitrary PHP function, given its name. All the remaining arguments are evaluated by FigDice and their result passed to the PHP function.
+**substr** ( `string`, `start` [, `length` ] ) | Your usual substring function. `start` is zero-based. If `length` is omitted, the function returns the right part of the `string`. | 
 
 
 ### XML-related Functions
