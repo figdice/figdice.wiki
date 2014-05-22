@@ -1,6 +1,6 @@
 #### `fig:case` Attribute
 
-This attributes operates in a similar way to [[fig:cond]], but additionally it enables to build a group of mutually exclusive conditions among sibling tags, much like the `switch / case` construct of the C language.
+This attribute operates in a similar way to [[fig:cond]], but additionally it enables to build a group of mutually exclusive conditions among sibling tags, much like the `switch / case` construct of the C language.
 
 A group of mutually exclusive conditions is automatically made up, as soon as several sibling tags (i.e. immediate children of the same parent) hold the fig:case attribute. The remaining siblings, which do not hold this attribute, are not part of the group.
 
@@ -11,7 +11,7 @@ The `default` construct of the C language can be achieved by adding to the group
 
 It is possible to nest several groups, at different levels of depth in the XML tree. Each group operates independently, within the node space of its parent tag.
 
-Note that each condition can test anything. Unlinke the switch/case construct, where one single expression is tested against several values, here each fig:case attribute can use a different condition. The only rule is that, as soon as one is satisfied, in the order of the DOM, then the group finishes.
+Note that each condition can test anything. Unlike the switch/case construct, where one single expression is tested against several values, here each fig:case attribute can use a different condition. The only rule is that, as soon as one is satisfied, in the order of the DOM, then the group finishes.
 
 ### Value
 [[Expression]].
