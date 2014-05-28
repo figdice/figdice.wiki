@@ -17,4 +17,4 @@ This means that, should a `Dictionary` object try to output some logs, it will a
 
 This approach enables a soft coupling between the FigDice library and your logging system: because most of the internal FigDice objects are created during the rendering phase, you cannot directly pass them a LoggerInterface instance through the Psr\Log\LoggerAwareInterface mechanism. Instead, the Factory and its Delegate singleton (which you provide) will create the bridge together.
 
-Additionally, you are free to implement any logging mechanism in any of your custom components ([[Feed]], [[User-defined Functions|Function]] etc.) because you keep control of how these instances are created, through their Factories. Therefore you can work either with the Psr\Log\LoggerAwareInterface or with FigDice's LoggerFactoryDelegate.
+Additionally, you are free to implement any logging mechanism in any of your custom components ([[Feeds|Feed]], [[User-defined Functions|Function]] etc.) because you keep control of how these instances are created, through their Factories. Therefore you can work either with the Psr\Log\LoggerAwareInterface or with FigDice's LoggerFactoryDelegate.
