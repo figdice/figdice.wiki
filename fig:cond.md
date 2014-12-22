@@ -12,7 +12,6 @@ If **false**, the engine skips the tag and all its contents, including active di
 ### Example
 ~~~~xml
 <div>
-mpty </span>
-	<span fig:cond="/data == 12"> Will show only if /data equals 12! </span>
+  <span fig:cond="/data == 12"> Will show only if /data equals 12! </span>
 </div>
 ~~~~
