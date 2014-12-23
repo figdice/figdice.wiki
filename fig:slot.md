@@ -3,7 +3,8 @@
 Defines a named placeholder for optional contents which are produced somewhere else in the templates.
 The contents are wired in place of slot by means of one or more [[fig:plug]] directives.
 
-The outer tag of the slot (the tag that carries the fig:slot attribute) is always mute.
+The outer tag of the slot (the tag that carries the fig:slot attribute) is automatically mute if you plug contents into it. Otherwise, if the default slot contents is to be displayed, it comes with its outer tag.
+
 In case no corresponding fig:plug was found at the end of the rendering workflow,
 the contents of the fig:slot remain there. This is a mean to provide default contents for a slot.
 
