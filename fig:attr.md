@@ -4,7 +4,7 @@ Attaches a dynamic or conditional attribute to the parent tag.
 
 Sometimes (well, often in fact) your tags must hold some attributes only under certain conditions. Although you could give them a dynamic value using `{ }` brackets, it is not enough to decide dynamically whether to show them at all.
 
-The `fig:attr` directive is a non-rendered tag that you place right below a parent tag (ie. immediate child). You specify an attribute name and a value, which will render at the container tag's level. And, because `fig:attr` is a tag, you can associate to it a `fig:cond` attribute.
+The `fig:attr` directive is a non-rendered tag that you place right below a parent tag (ie. immediate child). You specify an attribute name and a value, which will render at the container tag's level. And, because `fig:attr` is a tag, you can associate to it a [[fig:cond]] attribute.
 
 ### Attributes
 `name` : required, static
