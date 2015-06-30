@@ -15,7 +15,7 @@ The built-in functions are described in the following tables.
 |----|---|
 **count** ( `<indexed array>` ) | Returns the number of items in the specified collection.
 **sum** ( `<indexed array of numbers>` ) | Returns the sum of the numbers in the array.
-**sum** ( `<array>/<common property>` ) | If you have an array of objects with a common property which you wish to sum up, you can use the sum( ) function, specifying the array slash the property. Those objects which don't have the prop, or whose said prop is not a number, won't be taken into account in the summation. See https://github.com/gabrielzerbib/figdice/commit/6449282afe4340c8c6e4ab18b2a027cbbaaee5cd for details.
+**sum** ( `<array>/<common property>` ) | If you have an array of objects with a common property which you wish to sum up, you can use the sum( ) function, specifying the array slash the property. Those objects which don't have the prop, or whose said prop is not a number, won't be taken into account in the summation. See 6449282afe4340c8c6e4ab18b2a027cbbaaee5cd for details.
 
 ### Functions operating on iterations
 
