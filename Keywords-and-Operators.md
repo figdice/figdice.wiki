@@ -6,6 +6,7 @@ Below is the list of the keywords and operators supported by the FigDice [[Expre
 |`-`|	(minus sign) Numerical substraction, Unary negative sign.|
 |`*`|	(star sign) Numerical multiplication.|
 |`div`|	Numerical division (the Slash symbol has a different meaning in FigDice: see Path). Does not raise a Division by Zero error: rather, returns false.|
+|`mod`|	Your usual Modulo operator|
 |`true`|	The constant True.|
 |`false`|	The constant False.|
 |`==`|	Test of Equality.|
