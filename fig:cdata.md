@@ -7,3 +7,11 @@ The specified file is integrated as is at the position of the current tag in the
 ### Attributes
 `file` : required, static
 The name of the file to load. The path must be relative to the current FigDice file.
+
+### Example
+
+~~~~
+<ul>
+  <fig:cdata file="unparsed-menu.html" />
+</ul>
+~~~~
