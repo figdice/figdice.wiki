@@ -1,4 +1,5 @@
 # Tags and Attributes
+- [[fig:append]]
 - [[fig:attr]]
 - [[fig:auto]]
 - [[fig:call]]
