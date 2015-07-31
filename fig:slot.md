@@ -8,7 +8,7 @@ Note that the envelope tag of the slot (the tag that carries the `fig:slot` attr
 In case no corresponding fig:plug was found at the end of the rendering workflow,
 the contents of the fig:slot remain there. This is a mean to provide default contents for a slot.
 
-The default contents are always overwritten as soon as there is one [[fig:plug]], even if it is and appending one (`fig:append` attribute).
+The default contents are always overwritten as soon as there is one [[fig:plug]], even if it is and appending one ([[fig:append]] attribute).
 
 ### Value
 The name of the placeholder.
