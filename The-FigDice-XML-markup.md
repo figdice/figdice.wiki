@@ -4,6 +4,7 @@ The tags and attributes of FigDice make it possible to control the behavior of t
 
 The following tags and attributes are supported:
 
+- [[fig:append]]
 - [[fig:attr]]
 - [[fig:auto]]
 - [[fig:call]]
