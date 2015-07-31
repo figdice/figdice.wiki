@@ -103,7 +103,8 @@ Besides, inside the inner loop, you can access the current element of the parent
 
 ~~~~xml
     Colors: <ol>
-        <li fig:walk="colors"><fig:span fig:text="." /> (<fig:span fig:text="../price" />)
+        <li fig:walk="colors"><fig:span fig:text="." /> 
+          (<fig:span fig:text="../price" />)</li>
     </ol>
 ~~~~
 
@@ -111,9 +112,11 @@ so as to obtain the following `<li>` tags:
 
 ~~~~html
     Colors: <ol>
-        <li>black (19.99)</li>
-        <li>white (19.99)</li>
+        <li>black
+          (19.99)</li>
+        <li>white 
+          (19.99)</li>
     </ol>
 ~~~~
 
-_Note_: for more clarity, we used here a non-existing `<fig:span>` tag, which has no meaning in the FigDice grammar, but because it is a `fig:*` tag it is automatically [[muted|fig:mute]] .
+_Note_: for more clarity, we used here a non-existing `<fig:span>` tag, which has no meaning in the FigDice grammar, but because it is a `fig:*` tag it is automatically [[muted|fig:mute]].
