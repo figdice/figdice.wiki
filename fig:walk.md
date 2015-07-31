@@ -1,0 +1,1 @@
+TODO: caution: fig:cond is executed _before_ fig:walk. But fig:text is run on the context.
