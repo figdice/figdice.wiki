@@ -1,1 +1,1 @@
-### Try a [Live Demo](http://demo.figdice.org/) now!
+### Try a [Live Demo](http://demo.figdice.org/) now! ![Logo](https://c.fsdn.com/allura/p/figdice/icon)
