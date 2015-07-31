@@ -6,4 +6,4 @@ FigDice implements a powerful expression engine based on the principle that the 
 
 This principle results in a very simple yet robust syntax, which provides a way to use homogeneous data available in the [[Universe]], perform operations with them, control the iterations of loops, etc.
 
-An Expression is made of arithmetical, logical and string operations on data elements ([[Paths]]) present in the [[Universe]], and on literal strings, numerical and boolean values, as well as [[Function|Built-in-Functions]] calls.
+An Expression is made of arithmetical, logical and string operations on data elements ([[Paths|Path]]) present in the [[Universe]], and on literal strings, numerical and boolean values, as well as [[Function|Built-in-Functions]] calls.
