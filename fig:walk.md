@@ -4,7 +4,7 @@ This attribute creates a loop on a collection.
 
 The holding tag itself along with and all its children, are repeated once per item in the collection.
 
-See also [[Iterations and Context]].
+The directive is similar to the PHP `foreach` construct. See also [[Iterations and Context]].
 
 ### Value
 [[Expression]].
