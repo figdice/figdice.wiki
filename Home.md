@@ -1,4 +1,4 @@
-# Manual
+# Manual ![Logo](https://c.fsdn.com/allura/p/figdice/icon)
 
 See also http://www.figdice.org/en/manual.html
 
