@@ -24,4 +24,18 @@ Result
   <span>Hello</span>
 
 <div id="div2"> <span>World</span> </div>
-~~~~			
+~~~~
+
+### Discussion
+
+Use the `fig:mute` attribute whenever you are not sure whether the envelope tag should, or shoud not be displayed, according to real world condition.
+
+If you only need dummy tag to hold more logics (such as [[fig:text]]) but you want it always mute, you should use a `<fig:*>`-like tag. Any tag in the `<fig:  >` namespace is always mute, wether or not it exists in the FigDice grammar.
+
+For example, if you want to display the contents of `expr` as plain text, you could write:
+
+~~~~xml
+<fig:mute fig:text="expr" />
+~~~~
+
+where the **tag** `<fig:mute>` does not exist, but is still in the `fig:` namespace, so it will always be muted.
