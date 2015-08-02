@@ -22,6 +22,9 @@ author/firstName
 
 If a requested key does not exist, the result is empty. There is no error in descending an non-existing path: querying sub-keys of a non-existing path returns empty successfully.
 
+
+#### Dots
+
 There are two special keys, used to access the current item in an iteration, and the parent loops' items in nested [[fig:walk]] loops: the simple-dot `.`, and the double-dot `..`.
 
 The simple-dot `.` is generally used to express the current iteration when it contains an immediate value; that is, inside a [[fig:walk]] where each value is not a dictionary on its own, but rather a scalar value which you wish to use in [[fig:text]] for example.
@@ -56,6 +59,9 @@ The double-dot `..` lets you go up one loop's level, and then access the sub-key
     </td>
  </tr>
 ~~~~
+
+It should be noted that, outside any loop, the dot `.` symbol refers to the **full top-level universe**. It is an array by nature, whose keys are the mounting points (the union of all your targets).
+
 
 #### Path and Objects
 
