@@ -25,7 +25,7 @@ If a requested key does not exist, the result is empty. There is no error in des
 
 #### Dots
 
-There are two special keys, used to access the current item in an iteration, and the parent loops' items in nested [[fig:walk]] loops: the simple-dot `.`, and the double-dot `..`.
+There are two special keys, used to access the current item in an [[iteration|Iterations and Context]], and the parent loops' items in nested [[fig:walk]] loops: the simple-dot `.`, and the double-dot `..`.
 
 The simple-dot `.` is generally used to express the current iteration when it contains an immediate value; that is, inside a [[fig:walk]] where each value is not a dictionary on its own, but rather a scalar value which you wish to use in [[fig:text]] for example.
 
