@@ -29,3 +29,10 @@ It is important to note that the envelope tag, to which you give the `fig:walk` 
     <li fig:cond="/shouldRunLoop == true" fig:walk="/arrayOfItems" fig:text="itemPrice"></li>
 </ul>
 ~~~~
+
+
+**Iterating on Objects**
+
+You can pass a PHP object as the result of the expression in a `fig:walk` loop, but the current limitation is that the object must implement the [[Countable|http://www.php.net/manual/en/class.countable.php]] SPL interface.
+
+If you pass an object that does not implement this interface, _even if it implements Traversable_, then the loop consists in one single iteration, whose context is the object itself.
