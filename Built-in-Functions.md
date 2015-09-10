@@ -41,6 +41,7 @@ In nested loops, if you need to use iteration functions on outer loop's items, y
 **format_number** (`number` [, `decimals` [, `decPoint` [, `thousandSep` ]]] ) | Returns a numeric value formatted with the specified number of decimal digits, symbol for decimal point, and symbol for thousands separator.<br>The first argument is mandatory, the others are optional.<br><br>`decimals` defaults to 2.<br>`decPoint` defaults to comma ','.<br>`thousandSep` defaults to space ' '.
 **format_timestamp** |  | 
 **GET** ( `string` ) | Returns the value of the specified URL parameter from the HTTP GET request.<br>Returns empty if the parameter does not exist.
+**htmlentities** ( `string` ) | Returns the escaped version of the parameter, by converting all applicable characters to HTML entities.
 **if**  ( `condition`, `thenExpression`, `elseExpression` ) | This function acts as the ternary operator. If `condition` is true, returns `thenExpression`. If false, returns `elseExpression`.
 **not** ( `expression` ) | This function is the logical Not operation. It evaluates the logical expression and returns it negation.
 **php** ( `funcName` [, `arguments...` ] ) | Executes an arbitrary PHP function, given its name. All the remaining arguments are evaluated by FigDice and their result passed to the PHP function.
