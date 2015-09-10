@@ -15,7 +15,7 @@ See also http://www.figdice.org/en/manual.html
   1. [[Views|View]]
   1. [[Data Providers (Feeds)|Feed]]
   1. [[Output Filters|Filter]]
-  1. [[User-defined Functions|Function]]
+  1. [[User-defined Functions]]
   1. [[Logging]]
 1. [[Internationalization]]
   1. [[Dictionaries|Dictionary]]
