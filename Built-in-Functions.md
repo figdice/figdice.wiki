@@ -6,7 +6,7 @@ During a function call, all the arguments are evaluated beforehand, and then pas
 
 Functions names are case-sensitive.
 
-In addition to the Built-in Functions, you can develop your own [[User-defined functions]] using the provided API.
+In addition to the Built-in Functions, you can develop your own [[User-defined Functions]] using the provided API.
 
 The built-in functions are described in the following tables.
 
