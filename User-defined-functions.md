@@ -11,7 +11,7 @@ The arguments it receives are:
 
 The ViewElement object in the first argument of your FigFunction implementation, is used mainly for error handling purposes.
 
-To make your [[View]] aware of the your User-Defined Functions, you must use a [[FunctionFactory]] object.
+To make your [[View]] aware of the your User-Defined Functions, you must use a [FunctionFactory](../blob/master/src/figdice/FunctionFactory.php) object.
 
 ### FunctionFactory
 
