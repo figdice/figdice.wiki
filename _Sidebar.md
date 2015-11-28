@@ -7,6 +7,7 @@
 - [[fig:cdata]]
 - [[fig:cond]]
 - [[fig:dictionary]]
+- [[fig:doctype]]
 - [[fig:feed]]
 - [[fig:filter]]
 - [[fig:include]]
