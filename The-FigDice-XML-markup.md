@@ -12,6 +12,7 @@ The following tags and attributes are supported:
 - [[fig:cdata]]
 - [[fig:cond]]
 - [[fig:dictionary]]
+- [[fig:doctype]]
 - [[fig:feed]]
 - [[fig:filter]]
 - [[fig:include]]
