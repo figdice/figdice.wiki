@@ -25,7 +25,7 @@ Result:
 The `fig:doctype` attribute is only available since FigDice 2.2 as a shorthand for the verbose sequence
 
 ~~~~xml
-`<[CDATA[<!doctype html>]]>`
+<[CDATA[<!doctype html>]]>
 ~~~~
 
 that had to be used previously. It also makes unnecessary the use of an outer template tag, whose purpose was often solely to contain the said CDATA sequence.
