@@ -30,3 +30,4 @@ The `fig:doctype` attribute is only available since FigDice 2.2 as a shorthand f
 
 that had to be used previously. It also makes unnecessary the use of an outer template tag, whose purpose was often solely to contain the said CDATA sequence.
 
+This directive is only useful for HTML rendering, which represents the main use case for FigDice.
