@@ -1,7 +1,5 @@
 #### `fig:doctype` Attribute
 
-This attribute is available only on the root node of a template. If specified on any other node, it is ignored.
-
 This directive tells the engine to produce a `<!doctype>` instruction at the very beginning of the rendered output.
 
 The value printed in the resulting `<!doctype>` instruction, is extracted from the **static** attribute (uninterpreted).
@@ -22,7 +20,7 @@ Result:
 ~~~~
 
 ### Discussion
-The `fig:doctype` attribute is only available since FigDice 2.2 as a shorthand for the verbose sequence
+The `fig:doctype` attribute is only available since FigDice 2.2 as a shortcut for the verbose sequence
 
 ~~~~xml
 <[CDATA[<!doctype html>]]>
