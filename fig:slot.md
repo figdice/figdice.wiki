@@ -16,31 +16,48 @@ The default contents are overwritten, along with the envelope tag, as soon as th
 
 If you do not want defaut contents for your slot, and no envelope, in case there is no corresponding `fig:plug`, you should explicitly mute the slot tag.
 
+
+See [[fig:plug]] for further details and examples.
+
 ### Examples
 
 ~~~~xml
-<title fig:slot="titleSlot">Welcome</title>
+<head>
+  <title fig:slot="titleSlot">Welcome</title>
+</head>
 ~~~~
 
 In the above example, if nothing is plugged in this slot, the result will be:
 
 ~~~~html
-<title>Welcome</title>
+<head>
+  <title>Welcome</title>
+</head>
 ~~~~
 
-The `<title>` tag here, is the envelope of the slot's default.
+The `<title>` tag here, is the envelope of the slot's default. (The `<head>` is indicated in the example only for some context.)
 
-On the contrary, if a matching plug is encountered during the template rendering, for example:
+On the contrary, if a matching plug is encountered anywhere in the template, for example:
 
 ~~~~xml
 <title fig:plug="titleSlot">Home</title>
 ~~~~
 
-then the rendered title for the page is:
+then the rendered title for the page remains positioned inside its `<head>` section (no matter the actual location of the `fig:plug` directive within the template's flow), and reads:
 
 ~~~~html
-<title>Home</title>
+<head>
+  <title>Home</title>
+</head>
 ~~~~
 
-Note that the resulting `<title>` tag, in the example *with* `fig:plug`, is that of the plug, rather than that of the slot, which is then ignored.
+Note that the resulting `<title>` tag, in the example *with* `fig:plug`, is the one of the plug, rather than that of the slot, which is then ignored.
 
+
+In order to simply anchor a placeholder for future optional contents, but completely ignored if no matching plugs, you can mute the slot:
+
+~~~~xml
+<dummy fig:mute="true" fig:slot="optionalSlot" />
+~~~~
+
+If no plug is found for this slot, it will render to nothing. If one or more plugs are found, they will completely replace the placeholder and its `dummy` tag in this example.
