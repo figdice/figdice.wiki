@@ -18,11 +18,17 @@ In this statement, the FigDice engine defines the macro called `MyMacro`. It doe
 
 The effect of this call is that FigDice then behaves as if you had pasted inline the piece of tree defined by the macro.
 
+### Discussion
+
 Unlike the [[fig:plug]]/[[fig:slot]] mechanism, the macro call must be already defined by the time of the call instruction -- potentially in an included file.
+
+#### Context of execution
 
 Unlike the [[fig:plug]]/[[fig:slot]] mechanism, where the plug is rendered using the global [[Universe]] available at the end of the rendering time, a macro call is executed with the current data [[Context]].
 In particular, a relative [[Path]] in a FigDice expression inside a macro, refers to the local context of data of the [[fig:call]] instruction.
 This makes it possible to call a macro from within a [[fig:walk]], for example.
+
+#### Macro parameters
 
 Besides, a macro accepts calling arguments: every non-fig attributes specified at the [[fig:call]] tag level, are passed as arguments to the macro. They are added to the local context, and can be used in the macro as relative names in FigDice [[Expressions|Expression]].
 
@@ -36,4 +42,4 @@ will invoke the rendering of the macro `MyMacro`, by pushing on the stack of ava
 
 You can pass any number of named arguments. Keep in mind that their values are FigDice evaluated [[Expressions|Expression]]. In particular, arguments can even be complex data structures or objects, as received from a Feed.
 
-Additionally, you can pass more complex variables to a macro call, by using the special child tag: `fig:param`.
+Additionally, you can pass more complex variables to a macro call, by using the special child tag: [[fig:param]].
