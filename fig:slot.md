@@ -22,7 +22,9 @@ In the above example, if nothing is plugged in this slot, the result will be:
 <title>Welcome</title>
 ~~~~
 
-Otherwise, if a matching plug is encountered during the template rendering, for example:
+The `<title>` tag here, is the envelope of the slot's default.
+
+On the contrary, if a matching plug is encountered during the template rendering, for example:
 
 ~~~~xml
 <title fig:plug="titleSlot">Home</title>
@@ -33,6 +35,8 @@ then the rendered title for the page is:
 ~~~~html
 <title>Home</title>
 ~~~~
+
+Note that the resulting `<title>` tag, in the example *with* `fig:plug`, is that of the plug, rather than that of the slot, which is then ignored.
 
 ### Value
 The name of the placeholder.
