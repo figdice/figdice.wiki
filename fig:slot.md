@@ -14,7 +14,7 @@ In case no corresponding `fig:plug` was found at the end of the rendering workfl
 
 The default contents are overwritten, along with the envelope tag, as soon as there is one [[fig:plug]], even if it is an appending one ([[fig:append]] attribute).
 
-If you do not want defaut contents for your slot, and no envelope, in case there is no corresponding `fig:plug`, you should explicitly mute the slot tag.
+If you do not want default contents for your slot, and no envelope, in case there is no corresponding `fig:plug`, you should explicitly mute the slot tag.
 
 
 See [[fig:plug]] for further details and examples.
