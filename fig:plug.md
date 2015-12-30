@@ -73,8 +73,9 @@ If you wish to obtain the following result, by using several appending plugs:
 ~~~~html
 <head>
   <style>
-    body { background-color: silver; }
+    body { background-color: silver; } /*will always be here*/
     li { color: red; }
+    a { color: pink; }
   </style>
 </head>
 ~~~~
@@ -84,15 +85,16 @@ you can use this construct:
 ~~~~xml
 <head>
   <style>
+    body { background-color: silver; } /*will always be here*/
     <fig:mute fig:slot="styleSlotWithoutEnvelope" />
   </style>
 </head>
 
 <fig:mute fig:plug="styleSlotWithoutEnvelope">
-    body { background-color: silver; }
+    li { color: red; }
 </fig:mute>
 
 <fig:mute fig:plug="styleSlotWithoutEnvelope" fig:append="true">
-    li { color: red; }
+    a { color: pink; }
 </fig:mute>
 ~~~~
