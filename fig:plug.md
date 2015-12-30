@@ -13,7 +13,11 @@ The location of your `fig:plug` call has no consequence: the slot that is being 
 
 When you plug something into a slot, the complete `fig:plug` node is used: its rendered contents, and its envelope tag and rendered attributes.
 
-The rendering of a `fig:plug` takes place in the [[context|Iterations-and-Context]] of the plug node itself, not in that of the corresponding slot.
+#### Context of execution
+
+The rendering of a `fig:plug`is done at the very end of the rendering process. It takes place in the global [[context|Iterations-and-Context]], not in that of the corresponding slot. The [[Universe]] available to the engine when rendering a `fig:plug` contains everything that has been [[mounted|fig:feed]] by the time the engine reaches the end of the template.
+
+#### Append or replace
 
 By default, a `fig:plug` replaces (overwrites) the [[fig:slot]]'s default or previous content. If you use several `fig:plug` directives for the same plug name, only the last one (during the rendering flow) ends up in the slot.
 You can modify this behavior with the help of the [[fig:append]] flag, by specifying `fig:append="true"` next to the `fig:plug` attribute. In this case, the previous contents in the slot are kept, and your plug call concatenates new content to the previous one.
