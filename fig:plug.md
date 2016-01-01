@@ -14,8 +14,21 @@ The location of your `fig:plug` call has no consequence: the slot that is being 
 When you plug something into a slot, the complete `fig:plug` node is used: its rendered contents, and its envelope tag and rendered attributes.
 
 #### Context of execution
+*Since version 2.3*
+
+`fig:plug`s are rendered in the context of their actual location (loop iterations, available [[Universe]] data, etc.)
+The produced result is injected into the corresponding [[slots|fig:slot]] at the end of the template's rendering life-cycle, but the contents of each plug were calculated in place.
+
+*Prior to 2.3*
 
 The rendering of a `fig:plug`is done at the very end of the rendering process. It takes place in the global [[context|Iterations-and-Context]], not in that of the corresponding slot. The [[Universe]] available to the engine when rendering a `fig:plug` contains everything that has been [[mounted|fig:feed]] by the time the engine reaches the end of the template.
+
+If you wish to obtain the pre-2.3 behaviour with a more recent version of FigDice library, you can use an option at [[View]] construction time:
+
+~~~~php
+$view = new View([View::GLOBAL_PLUGS]);
+~~~~
+
 
 #### Append or replace
 
