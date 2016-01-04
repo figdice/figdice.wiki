@@ -14,7 +14,7 @@ A `fig:call` directive voids the holding tag and its contents: it does not appea
 
 ### Discussion
 
-If the specified macro is not yet defined when the engine processes the `fig:call`, the call is ignores and does not produce any result.
+If the specified macro is not yet defined when the engine processes the `fig:call`, the call is ignored and does not produce any result.
 
 
 #### Context of execution
