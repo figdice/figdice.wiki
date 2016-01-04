@@ -8,6 +8,7 @@ This is the calling directive for invoking a [[macro|fig:macro]].
 ~~~~
 
 A `fig:call` directive voids the holding tag and its contents: it does not appear in the rendered result. Therefore, it is meaningless to place content inside a tag with the `fig:call` attribute.
+A tag with `fig:call` attribute is likely to be auto-closed, but for [[fig:param]] children.
 
 ### Value
 **static**: the name of the macro to invoke.
