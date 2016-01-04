@@ -24,7 +24,8 @@ Unlike the [[fig:plug]]/[[fig:slot]] mechanism, the macro call must be already d
 
 #### Context of execution
 
-Just like for the [[fig:plug]]/[[fig:slot]] mechanism (since v2.3), a macro call is executed with the current data [[Context|Iterations and Context]].
+Just like for the [[fig:plug]]/[[fig:slot]] mechanism (since v2.3), a macro call is executed with the current data [[Context|Iterations and Context]] of the [[fig:call]].
+
 In particular, a relative [[Path]] in a FigDice expression inside a macro, refers to the local context of data of the [[fig:call]] instruction.
 This makes it possible to call a macro from within a [[fig:walk]], for example.
 
