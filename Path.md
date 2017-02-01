@@ -80,7 +80,22 @@ public function isKeyName()
 
 The Object oriented way has higher priority over the associative array way. When both a getter method and a public property exist for the interrogated key, the getter method is used. If both `get...()` and `is...()` are defined on the object, the `get` method is used by the Path expression.
 
-Attention: the Path access only public members on objects. If the object has a non public member corresponding to the key name, the Path will return null.
+> Attention:
+
+The Path can only access public members on objects. If the object has a non public member corresponding to the key name, the Path will return null.
+
+> Magic:
+
+If a class is able to process a `getXxx()` method through its magic `__get` or `__call` methods, but without explicitly defining the method, then the *getter* is not visible to the FigDice engine, unless you declare the method in the Php Doc Block of the class:
+
+~~~~php
+/**
+ * Offers 'something' to the Universe.
+ * @method string getSomething()
+ */
+class MyClass {...
+}
+~~~~
 
 #### Aggregate arrays
 
