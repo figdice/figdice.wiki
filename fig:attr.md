@@ -23,3 +23,25 @@ If you need an attribute without a value, and without even the equal sign, you c
 	<fig:attr name="class" value=" 'success' "  fig:cond="someCond == true" />
 </div>
 ~~~~
+
+renders: (provided that `someCond` evaluates to `true`)
+
+~~~~html
+<div class="success">
+</div>
+~~~~
+
+
+Or, when using the `flag` indicator:
+
+~~~~xml
+<input name="firstname" type="text" fig:void="true">
+    <fig:attr name="required" flag="true"/>
+</input>
+~~~~
+
+gives:
+
+~~~~html
+<input name="firstname" type"text" required>
+~~~~
