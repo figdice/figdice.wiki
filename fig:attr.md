@@ -7,14 +7,14 @@ Sometimes (well, often in fact) your tags must hold some attributes only under c
 The `fig:attr` directive is a non-rendered tag that you place right below a parent tag (ie. immediate child). You specify an attribute name and a value, which will render at the container tag's level. And, because `fig:attr` is a tag, you can associate to it a [[fig:cond]] attribute.
 
 ### Attributes
-`name` : required, static
+`name` : required, static.
 The attribute name in the container tag.
 
-`value` : optional, evaluated
+`value` : optional, evaluated.
 The dynamic value that you want for your attribute. Notice that, because it is evaluated, if you want to render a string literal as the attribute value, you must enclose it in `' '` single-quotes.
 If you don't specify a `value`, the inner contents of the `<fig:attr>` tag is rendered as the attribute's value.
 
-`flag` : optional, evaluated
+`flag` : optional, evaluated.
 If you need an attribute without a value, and without even the equal sign, you can specify the `flag="true"` option.
 
 ### Example
