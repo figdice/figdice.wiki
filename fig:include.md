@@ -10,7 +10,7 @@ Consequently, the Context (Universe, Iterations, Macros etc.) is continued in th
 In the current version, there is no run-time check to avoid infinite inclusion loops.
 
 ### Attributes
-`file` : required, static
+`file` : required, static.
 The file to include. It **must** be a relative path from the caller template.
 
 ### Example
