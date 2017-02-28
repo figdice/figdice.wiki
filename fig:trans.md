@@ -11,8 +11,10 @@ In the current version, there is no run-time check to avoid infinite inclusion l
 ### Attributes
 `source` : optional, static
 The language of the inline content.
+
 `dict` : required, static
 The alias of the [[dictionary|Dictionary]], loaded by [[fig:dictionary]] in which to look for the key.
+
 `key` : optional, static
 The key for which to search internationalized version in the [[View]]'s target language.
 If the key is not specified, the engine will use the inner contents of the `fig:trans` tag as the key.
