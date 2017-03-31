@@ -1,3 +1,5 @@
+# [[Home]]
+
 # Tags and Attributes
 - [[:append|fig:append]]
 - [[:attr|fig:attr]]
