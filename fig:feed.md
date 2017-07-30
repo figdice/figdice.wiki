@@ -1,8 +1,8 @@
 #### `fig:feed` Tag
 
-It is with this tag that the template invokes a Data Provider (Feed).
+It is with this tag that the template invokes a Data Provider ([[Feed]]).
 The system instantiates the Feed object given its class name, specified in the `class` attribute.
-For more information on loading and instantiation of the provider, see classes: \figdice\Feed and \figdice\FeedFactory.
+For more information on loading and instantiation of the provider, see classes: [\figdice\Feed](../blob/3.x/src/figdice/Feed.php) and [\figdice\FeedFactory](../blob/3.x/src/figdice/FeedFactory.php).
 
 The result of the call to the provider object is added to the [[Universe]] of data, as a root branch with name specified in the `target` attribute.
 
