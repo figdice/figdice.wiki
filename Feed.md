@@ -1,0 +1,29 @@
+# The Feeds in FigDice
+
+## Inversion of control
+
+In FigDice, the templates are at the center of the story.
+Different pages inside an application will show different kinds of information. We think that the person who authors a Web page, is the one who should decide what to display, and how.
+
+FigDice enables the writing of reusable, embeddable widgets or components (see: Slots and Macros), which makes it easy for the HTML author to decide to put them in various locations without the need to modify the Controller that prepared the View.
+In fact, in FigDice, it is not the Controller that prepares the View! The Controller's role is to provide the View with a collection of parametric, reusable "beans", called Feeds, that a template can choose to activate in order to pull data inside the view, under the symbolic name that the template decides for itself.
+
+Each feed is represented by a separate class, and is dedicated to a particular task, such as:
+
+- provide the list of articles in a blog's category
+- provide the contents of the current shopping cart
+- return the detailed user's profile
+- provide the top 10 ordered products in the past hour
+
+and so on.
+
+The template authors may decide to add the widget of their choice, no matter the URI or the context of the page.
+The application developers might, in turn, prepare as many atomic feeds as requested by the Web authors, with the appropriate caching strategy, so as to be reused efficiently across the application.
+
+## The Feed class
+
+The template invokes a feed via the [:feed] tag, by specifying its class, and arguments.
+A Feed class derives from abstract [Feed] and implements the run() method, whose return value (of any type you wish) is loaded into the view's Universe under the symbolic name specified in the feed tag.
+
+## Feed Factories
+
