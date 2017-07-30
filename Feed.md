@@ -32,4 +32,7 @@ Most of the time, a Feed class relies on some dependencies (such as: database co
 
 The role of the [Feed Factories](../blob/3.x/src/figdice/FeedFactory.php) is to supply FigDice with Feed instances by handling the dependency wiring.
 
+You create a `FeedFactory` instance and register it with the [View](../blob/3.x/src/figdice/View.php) by calling `registerFeedFactory(FeedFactory $factory)`.
+Your factory is in charge with the creation of the Feed instances that correspond to an array of class names (the class invoked by the [[fig:feed]] tag). If your factory does not handle a particular class, it simply returns null to let the engine chain the other registered factories.
+
 
