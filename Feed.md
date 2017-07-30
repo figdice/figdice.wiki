@@ -23,7 +23,13 @@ The application developers might, in turn, prepare as many atomic feeds as reque
 ## The Feed class
 
 The template invokes a feed via the [[fig:feed]] tag, by specifying its class, and arguments.
-A `Feed` class derives from abstract [Feed](../blob/3.x/src/figdice/Feed.php) and implements the `run()` method, whose return value (of any type you wish) is loaded into the view's Universe under the symbolic name specified in the feed tag.
+A `Feed` class derives from abstract [Feed](../blob/3.x/src/figdice/Feed.php) and implements the `run()` method, whose return value (of any type you wish) is loaded into the view's [[Universe]] under the symbolic name specified in the feed tag.
 
 ## Feed Factories
+
+A Feed class is instantiated on demand, if and when a Template file invokes it.
+Most of the time, a Feed class relies on some dependencies (such as: database connection, caching layer and so on) and it is not enough for the FigDice engine to just construct a `new` instance.
+
+The role of the [Feed Factories](../blob/3.x/src/figdice/FeedFactory.php) is to supply FigDice with Feed instances by handling the dependency wiring.
+
 
