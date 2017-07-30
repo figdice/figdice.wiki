@@ -22,8 +22,8 @@ The application developers might, in turn, prepare as many atomic feeds as reque
 
 ## The Feed class
 
-The template invokes a feed via the [:feed] tag, by specifying its class, and arguments.
-A Feed class derives from abstract [Feed] and implements the run() method, whose return value (of any type you wish) is loaded into the view's Universe under the symbolic name specified in the feed tag.
+The template invokes a feed via the [[fig:feed]] tag, by specifying its class, and arguments.
+A `Feed` class derives from abstract [Feed](../blob/3.x/src/figdice/Feed.php) and implements the `run()` method, whose return value (of any type you wish) is loaded into the view's Universe under the symbolic name specified in the feed tag.
 
 ## Feed Factories
 
