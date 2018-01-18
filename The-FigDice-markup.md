@@ -23,8 +23,8 @@ The following tags and attributes are supported:
 - [[fig:plug]]
 - [[fig:slot]]
 - [[fig:text]]
-- [[fig:trans]] Tag
-- [[fig:trans|fig:trans_attr]] Attr
+- [[fig:trans-Tag]] Tag
+- [[fig:trans|fig:trans-Attribute]] Attr
 - [[fig:void]]
 - [[fig:walk]]
 
