@@ -25,3 +25,6 @@ If the key is not specified, the engine will use the inner contents of the `fig:
 		Please enter at least <b>{minChars}</b> characters.
 	</fig:trans>
 ~~~~
+
+### See Also
+[[fig:trans Attribute|fig:trans_attr]]
