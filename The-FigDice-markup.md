@@ -24,7 +24,7 @@ The following tags and attributes are supported:
 - [[fig:slot]]
 - [[fig:text]]
 - [[fig:trans]] Tag
-- [[fig:trans]] Attr
+- [[fig:trans|fig:trans_attr]] Attr
 - [[fig:void]]
 - [[fig:walk]]
 
