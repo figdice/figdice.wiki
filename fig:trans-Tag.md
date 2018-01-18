@@ -27,4 +27,4 @@ If the key is not specified, the engine will use the inner contents of the `fig:
 ~~~~
 
 ### See Also
-[[fig:trans|fig: trans-Attribute]] Attribute
+[[fig:trans|fig:trans-Attribute]] Attribute
