@@ -4,7 +4,7 @@ This attribute provides dynamic contents to the holding tag.
 
 Its value is an [[expression]] whose result is used as the contents of the tag, in place of all its children.
 
-**/!\** CAUTION: All the children are removed, including active tags such as [[fig:include]] or [[fig:feed]].
+**/!\\** CAUTION: All the children are removed, including active tags such as [[fig:include]] or [[fig:feed]].
 
 ## Value
 
