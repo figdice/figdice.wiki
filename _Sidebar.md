@@ -21,5 +21,6 @@
 - [[:slot|fig:slot]]
 - [[:text|fig:text]]
 - [[:trans|fig:trans]]
+- [[:val|fig:val]]
 - [[:void|fig:void]]
 - [[:walk|fig:walk]]
